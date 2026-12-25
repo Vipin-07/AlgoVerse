@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://algoverseweb.vercel.app/sitemap.xml

@@ -1,213 +1,112 @@
 <div align="center">
 
-# 🚀 AlgoVerse
+<img src="public/assets/images/logo.png" width="110" alt="AlgoVerse logo"/>
 
-### Master the Art of Algorithms & Data Structures
+# AlgoVerse
 
-<p>
-An interactive learning platform designed to help students master Data Structures & Algorithms through visualizations, structured roadmaps, coding resources, and an engaging modern UI.
-</p>
+**Learn algorithms through examples, practice and visual explanations.**
 
-<p>
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express)](https://expressjs.com/)
 
-<a href="https://algoverseweb.vercel.app">
-<img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Website-7B61FF?style=for-the-badge"/>
-</a>
+[Explore the source](public/) · [Architecture](docs/ARCHITECTURE.md) · [Download source ZIP](https://github.com/Vipin-07/AlgoVerse/archive/refs/heads/main.zip)
 
-<a href="https://github.com/VipinBhardwaj-07">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Responsive](https://img.shields.io/badge/Responsive-Yes-success?style=for-the-badge)
+<img src="public/assets/images/og-image.png" alt="AlgoVerse project preview" width="90%"/>
 
 </div>
 
----
+## Overview
 
-# 📖 About
+AlgoVerse is a student-built learning platform that makes core data structures and algorithms easier to understand. A lesson combines explanations, code examples, exercises with hints and solutions, and quizzes with instant feedback. The optional Vera assistant adds conversational study help using the Groq API.
 
-AlgoVerse is a modern educational platform focused on making **Data Structures and Algorithms** easier to learn.
+## Highlights
 
-The platform combines beautiful UI, interactive learning, structured roadmaps, and AI-powered assistance to help students prepare for coding interviews and improve their problem-solving skills.
+| Area | What you can try |
+| --- | --- |
+| Core DSA | Arrays, lists, stacks, queues and searching |
+| Graph algorithms | BFS, DFS, shortest paths, topological sorting and more |
+| Dynamic programming | Practice recurrences and common patterns |
+| DSA journal | Focused articles on 15 algorithmic topics |
+| Vera | Optional AI chat and browser speech interaction |
+| Account features | Browser-local demo profile and preferences |
 
----
+## Run locally
 
-# ✨ Features
+Requirements: Node.js 20+ and npm.
 
-- 🎯 Complete DSA Roadmaps
-- 📚 Structured Learning Modules
-- 💻 Coding Resources
-- 🤖 AI Learning Assistant
-- 📈 Progress Tracking
-- 🌙 Modern Dark UI
-- 📱 Fully Responsive Design
-- ⚡ Smooth Animations
-- 🔍 Easy Navigation
-- 🚀 Fast Performance
+1. Download the [ZIP](https://github.com/Vipin-07/AlgoVerse/archive/refs/heads/main.zip) and extract it, or clone the repository.
+2. Open the project directory and run:
 
----
+```bash
+npm ci
+npm start
+```
 
-# 🖥️ Tech Stack
+3. Open **http://localhost:5000**. On Windows, you can also double-click `start-chatbot.bat` after installing Node.js. Lessons and quizzes work without an API key; Vera explains when it is in demo mode.
 
-| Technology | Purpose |
-|------------|----------|
-| HTML5 | Structure |
-| CSS3 | Styling |
-| JavaScript | Functionality |
-| Vercel | Deployment |
-| Git & GitHub | Version Control |
+For optional integrations, copy `.env.example` to `.env` and fill in your own values.
 
----
+| Variable | Purpose |
+| --- | --- |
+| `PORT` | Local Express port (default 5000) |
+| `GROQ_API_KEY` | Optional key to enable Vera responses |
+| `GROQ_MODEL` | Optional model override |
+| `STRIPE_SECRET_KEY` | Optional server-side Stripe checkout configuration |
+| `ENABLE_LIVE_CHECKOUT` | Defaults to false; only enable after implementing verified fulfillment |
+| `PUBLIC_URL` | Base address for hosted checkout return URLs |
+| `DEMO_CHECKOUT` | Set true for local simulation with no Stripe key; disabled in production |
 
-# 📂 Project Structure
+Do not enter real personal or payment details into the demo. Never publish `.env` or API keys. No paid features are activated by the checkout return page. Live checkout is disabled by default; implement payment verification and real entitlement storage before enabling it.
+
+## Project structure
 
 ```text
 AlgoVerse/
-
-│── index.html
-
-│── css/
-
-│── js/
-
-│── images/
-
-│── assets/
-
-│── pages/
-
-│── README.md
+├── api/                 Express app and Vercel API routes
+├── docs/                Architecture notes
+├── public/              Public pages, learning guides and SEO files
+│   └── assets/
+│       ├── css/         Shared styles
+│       ├── images/      Logo and preview image
+│       ├── js/          Client interactions and local demo helpers
+│       └── media/       Project walkthrough video
+├── tests/               Automated smoke checks
+├── .env.example
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── start-chatbot.bat    Windows launcher
+├── render.yaml
+├── vercel.json
+└── README.md
 ```
 
----
-
-# 🚀 Live Website
-
-### 🌐 https://algoverseweb.vercel.app
-
----
-
-# 📸 Preview
-
-> Add screenshots here.
-
-Example
-
-```
-images/homepage.png
-
-images/courses.png
-
-images/dashboard.png
-```
-
----
-
-# 🎯 Future Improvements
-
-- ✅ AI Code Review
-- ✅ Interactive Coding Playground
-- ✅ Quiz System
-- ✅ Authentication
-- ✅ User Dashboard
-- ✅ Progress Analytics
-- ✅ Leaderboard
-- ✅ Coding Challenges
-- ✅ Certificates
-- ✅ Community Discussion
-
----
-
-# ⚙️ Installation
-
-Clone the repository
+## Quality checks
 
 ```bash
-git clone https://github.com/VipinBhardwaj-07/AlgoVerse.git
+npm test
 ```
 
-Open the project
+The smoke tests cover public routes, key assets, API health, chat demo, safe checkout simulation and local demo-password hashing. Real Groq and Stripe calls are not made by the test suite.
 
-```bash
-cd AlgoVerse
-```
+## Deployment
 
-Run
+The Vercel configuration serves the `public/` website and the API functions under `/api/`. Render uses the root Node application. Configure your own server environment before enabling any external integrations.
 
-```bash
-Open index.html
-```
+## Limits and next steps
 
----
+- Account and preferences are local to one browser; production sign-in and authorization require a server-side identity system.
+- Lesson completion in the course UI is session-based.
+- Real paid access needs verified payment webhooks and a durable entitlement store.
+- No unverified learner counts, interview outcomes, or business metrics are claimed.
 
-# 🤝 Contributing
+## Developer
 
-Contributions are welcome!
+**Vipin Bhardwaj** · B.Tech Computer Science & Engineering (AI), Class of 2028
 
-1. Fork the repository
+[GitHub](https://github.com/Vipin-07) · [LinkedIn](https://www.linkedin.com/in/vipin-bhardwaj-55a5a93a9/)
 
-2. Create a new branch
-
-```bash
-git checkout -b feature-name
-```
-
-3. Commit your changes
-
-```bash
-git commit -m "Add new feature"
-```
-
-4. Push
-
-```bash
-git push origin feature-name
-```
-
-5. Create a Pull Request
-
----
-
-# 👨‍💻 Developer
-
-## Vipin Bhardwaj
-
-B.Tech Computer Science Engineering
-
-💜 Passionate about
-
-- Artificial Intelligence
-- Full Stack Development
-- Machine Learning
-- Data Structures & Algorithms
-
----
-
-# 🌐 Connect
-
-### Website
-
-https://algoverseweb.vercel.app
-
-### LinkedIn
-
-https://www.linkedin.com/in/vipin-bhardwaj-55a5a93a9
-
-### GitHub
-
-https://github.com/VipinBhardwaj-07
-
----
-
-<div align="center">
-
-## ⭐ If you like this project, don't forget to Star the Repository ⭐
-
-Made with ❤️ by Vipin Bhardwaj
-
-</div>
+Fork the repository or download a copy to experiment independently; changes to your own copy do not modify the original project.
