@@ -1,11 +1,11 @@
 services:
   - type: web
-    name: algoverse-chatbot
+    name: algoverse
     env: node
     plan: free
-    rootDir: "ALGO VERSE"
-    buildCommand: npm install
+    buildCommand: npm ci
     startCommand: npm start
+    healthCheckPath: /health
     envVars:
       - key: NODE_ENV
         value: production

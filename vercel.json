@@ -1,34 +1,66 @@
 {
-  "version": 2,
-  "builds": [
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "rewrites": [
     {
-      "src": "api/index.js",
-      "use": "@vercel/node"
+      "source": "/chat",
+      "destination": "/api/chat"
     },
     {
-      "src": "**/*",
-      "use": "@vercel/static"
+      "source": "/create-checkout-session",
+      "destination": "/api/create-checkout-session"
+    },
+    {
+      "source": "/health",
+      "destination": "/api/health"
     }
   ],
-  "routes": [
+  "redirects": [
     {
-      "src": "/chat",
-      "dest": "api/index.js"
+      "source": "/style.css",
+      "destination": "/assets/css/style.css",
+      "permanent": true
     },
     {
-      "src": "/api/chat",
-      "dest": "api/index.js"
+      "source": "/account.css",
+      "destination": "/assets/css/account.css",
+      "permanent": true
     },
     {
-      "src": "/create-checkout-session",
-      "dest": "api/index.js"
+      "source": "/article.css",
+      "destination": "/assets/css/article.css",
+      "permanent": true
     },
     {
-      "src": "/api/create-checkout-session",
-      "dest": "api/index.js"
+      "source": "/script.js",
+      "destination": "/assets/js/script.js",
+      "permanent": true
     },
     {
-      "handle": "filesystem"
+      "source": "/account.js",
+      "destination": "/assets/js/account.js",
+      "permanent": true
+    },
+    {
+      "source": "/logo.png",
+      "destination": "/assets/images/logo.png",
+      "permanent": true
+    },
+    {
+      "source": "/og-image.png",
+      "destination": "/assets/images/og-image.png",
+      "permanent": true
+    },
+    {
+      "source": "/algoverse_launch.mp4",
+      "destination": "/assets/media/algoverse_launch.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/favicon.png",
+      "destination": "/assets/images/logo.png",
+      "permanent": true
     }
   ]
 }
