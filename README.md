@@ -12,7 +12,7 @@
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Express](https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express)](https://expressjs.com/)
 
-[Explore the source](public/) · [Architecture](docs/ARCHITECTURE.md) · [Download source ZIP](https://github.com/Vipin-07/AlgoVerse/archive/refs/heads/main.zip)
+[Live website](https://algoverseweb.xyz/) · [Explore the source](public/) · [Architecture](docs/ARCHITECTURE.md) · [Download source ZIP](https://github.com/Vipin-07/AlgoVerse/archive/refs/heads/main.zip)
 
 <img src="public/assets/images/og-image.png" alt="AlgoVerse project preview" width="90%"/>
 

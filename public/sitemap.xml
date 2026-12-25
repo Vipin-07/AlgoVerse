@@ -3,112 +3,112 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
-    <loc>https://algoverseweb.vercel.app/</loc>
+    <loc>https://algoverseweb.xyz/</loc>
     <priority>1.0</priority>
 </url>
 
 <url>
-    <loc>https://algoverseweb.vercel.app/dsa-course.html</loc>
+    <loc>https://algoverseweb.xyz/dsa-course.html</loc>
     <priority>0.9</priority>
 </url>
 
 <url>
-    <loc>https://algoverseweb.vercel.app/graph-algorithms.html</loc>
+    <loc>https://algoverseweb.xyz/graph-algorithms.html</loc>
     <priority>0.8</priority>
 </url>
 
 <url>
-    <loc>https://algoverseweb.vercel.app/dynamic-programming.html</loc>
+    <loc>https://algoverseweb.xyz/dynamic-programming.html</loc>
     <priority>0.8</priority>
 </url>
 
 <url>
-    <loc>https://algoverseweb.vercel.app/about.html</loc>
+    <loc>https://algoverseweb.xyz/about.html</loc>
     <priority>0.5</priority>
 </url>
 
 <url>
-    <loc>https://algoverseweb.vercel.app/contact.html</loc>
+    <loc>https://algoverseweb.xyz/contact.html</loc>
     <priority>0.5</priority>
 </url>
 
 <url>
-    <loc>https://algoverseweb.vercel.app/privacy-policy.html</loc>
+    <loc>https://algoverseweb.xyz/privacy-policy.html</loc>
     <priority>0.4</priority>
 </url>
 
 <url>
-    <loc>https://algoverseweb.vercel.app/terms.html</loc>
+    <loc>https://algoverseweb.xyz/terms.html</loc>
     <priority>0.4</priority>
 </url>
 
 <url>
-    <loc>https://algoverseweb.vercel.app/sliding-window-patterns.html</loc>
+    <loc>https://algoverseweb.xyz/sliding-window-patterns.html</loc>
     <priority>0.8</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/bfs-vs-dfs.html</loc>
+    <loc>https://algoverseweb.xyz/bfs-vs-dfs.html</loc>
     <priority>0.8</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/dynamic-programming-patterns.html</loc>
+    <loc>https://algoverseweb.xyz/dynamic-programming-patterns.html</loc>
     <priority>0.8</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/two-pointers-technique.html</loc>
+    <loc>https://algoverseweb.xyz/two-pointers-technique.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/binary-search-guide.html</loc>
+    <loc>https://algoverseweb.xyz/binary-search-guide.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/backtracking-guide.html</loc>
+    <loc>https://algoverseweb.xyz/backtracking-guide.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/monotonic-stack.html</loc>
+    <loc>https://algoverseweb.xyz/monotonic-stack.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/heaps-priority-queues.html</loc>
+    <loc>https://algoverseweb.xyz/heaps-priority-queues.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/union-find.html</loc>
+    <loc>https://algoverseweb.xyz/union-find.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/topological-sort.html</loc>
+    <loc>https://algoverseweb.xyz/topological-sort.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/dijkstra-shortest-path.html</loc>
+    <loc>https://algoverseweb.xyz/dijkstra-shortest-path.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/trie-data-structure.html</loc>
+    <loc>https://algoverseweb.xyz/trie-data-structure.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/prefix-sums.html</loc>
+    <loc>https://algoverseweb.xyz/prefix-sums.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/linked-list-cycle-detection.html</loc>
+    <loc>https://algoverseweb.xyz/linked-list-cycle-detection.html</loc>
     <priority>0.7</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/greedy-algorithms.html</loc>
+    <loc>https://algoverseweb.xyz/greedy-algorithms.html</loc>
     <priority>0.7</priority>
 </url>
 
 <url>
-    <loc>https://algoverseweb.vercel.app/legal.html</loc>
+    <loc>https://algoverseweb.xyz/legal.html</loc>
     <priority>0.5</priority>
 </url>
 <url>
-    <loc>https://algoverseweb.vercel.app/support.html</loc>
+    <loc>https://algoverseweb.xyz/support.html</loc>
     <priority>0.5</priority>
 </url>
 
