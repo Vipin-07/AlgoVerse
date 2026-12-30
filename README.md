@@ -103,6 +103,14 @@ The Vercel configuration serves the `public/` website and the API functions unde
 - Real paid access needs verified payment webhooks and a durable entitlement store.
 - No unverified learner counts, interview outcomes, or business metrics are claimed.
 
+## Contribute
+
+Try a lesson and share feedback or [propose a worked graph example](https://github.com/Vipin-07/AlgoVerse/issues/8).
+
+[Contribution guide](CONTRIBUTING.md) · [Open issues](https://github.com/Vipin-07/AlgoVerse/issues)
+
+If this project has been useful to you, consider starring it on GitHub. Feedback and thoughtful contributions are welcome.
+
 ## Developer
 
 **Vipin Bhardwaj** · B.Tech Computer Science & Engineering (AI), Class of 2028
